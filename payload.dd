@@ -1,0 +1,11 @@
+REM Phone Wi-Fi Scanner - more detailed output
+
+DELAY 1500
+GUI r
+DELAY 400
+STRING cmd
+ENTER
+DELAY 600
+
+STRING netsh wlan show networks mode=bssid | findstr /i /c:"SSID" /c:"iPhone" /c:"Android" /c:"Galaxy" /c:"Pixel" /c:"Hotspot" /c:"Mobile" /c:"Phone" /c:"OnePlus" /c:"Xiaomi" /c:"Redmi"
+ENTER
